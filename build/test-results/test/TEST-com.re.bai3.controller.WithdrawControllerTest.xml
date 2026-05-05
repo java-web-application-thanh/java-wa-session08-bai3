@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.re.bai3.controller.WithdrawControllerTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-05-05T01:22:05" hostname="DESKTOP-UQIMPF5" time="0.733">
+  <properties/>
+  <testcase name="shouldRejectNotMultipleOf10000()" classname="com.re.bai3.controller.WithdrawControllerTest" time="0.733"/>
+  <system-out><![CDATA[08:22:04.047 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.re.bai3.controller.WithdrawControllerTest]: WithdrawControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+08:22:04.142 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.re.bai3.Bai3Application for test class com.re.bai3.controller.WithdrawControllerTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::               (v3.2.12)
+
+2026-05-05T08:22:04.415+07:00  INFO 28424 --- [    Test worker] c.r.b.controller.WithdrawControllerTest  : Starting WithdrawControllerTest using Java 17.0.12 with PID 28424 (started by LEGION in C:\Users\LEGION\Documents\Study_materials\Rikkei\II_2025_2026\Java_Web_Application_IT210-K24\ss8\bai3)
+2026-05-05T08:22:04.416+07:00  INFO 28424 --- [    Test worker] c.r.b.controller.WithdrawControllerTest  : No active profile set, falling back to 1 default profile: "default"
+2026-05-05T08:22:05.402+07:00  INFO 28424 --- [    Test worker] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-05-05T08:22:05.403+07:00  INFO 28424 --- [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-05-05T08:22:05.405+07:00  INFO 28424 --- [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-05-05T08:22:05.439+07:00  INFO 28424 --- [    Test worker] c.r.b.controller.WithdrawControllerTest  : Started WithdrawControllerTest in 1.185 seconds (process running for 1.995)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
